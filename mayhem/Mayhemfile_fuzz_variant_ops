@@ -1,0 +1,7 @@
+project: savantenvs/phpx
+target: fuzz_variant_ops
+
+cmds:
+  - cmd: /mayhem/fuzz_variant_ops
+    libfuzzer: true
+    timeout: 5

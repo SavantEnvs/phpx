@@ -1,0 +1,7 @@
+project: savantenvs/phpx
+target: fuzz_std_string
+
+cmds:
+  - cmd: /mayhem/fuzz_std_string
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,11 @@
+project: savantenvs/phpx
+target: fuzz_bigfloat
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_bigfloat/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_bigfloat
+    libfuzzer: true
+    timeout: 5
